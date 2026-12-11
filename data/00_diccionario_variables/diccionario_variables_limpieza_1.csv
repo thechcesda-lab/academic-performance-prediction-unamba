@@ -1,11 +1,11 @@
 ﻿Variable;Descripción;Ejemplo;Tipo
-SEMESTRE;Semestre académico;74543669;Categórico
-ESCUELA;Escuela profesional;LISETH;Categórico
-ASIGNATURA;Código de asignatura;VERA HUACHACA;Categórico
+SEMESTRE;Semestre académico;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+ESCUELA;Escuela profesional;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+ASIGNATURA;Código de asignatura;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
 grupo;No exite valores en las primeras filas;F;Categórico
-ASIGNATURA;Docente que dicta el curso;2002-03-05 00:00:00;Fecha/Hora
+ASIGNATURA;Docente que dicta el curso;<EJEMPLO_SINTETICO_ANONIMIZADO>;Fecha/Hora
 DOCENTE;Código institución educativa ;1376698;Categórico
-CODIGO;Código de estudiante inscrito en el curso;Público;Categórico
+CODIGO;Código de estudiante inscrito en el curso;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
 CPP;Promedio adquirido por procedimiento por materia dictada por docente;EXAMEN ORDINARIO;Categórico
 PCP;Promedio adquirido por procedimiento por materia dictada por docente;ADMISIÓN 2020-I;Texto
 PCA;Promedio adquirido por procedimiento por materia dictada por docente;EAAPII;Texto

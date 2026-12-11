@@ -113,7 +113,7 @@ inscripcion__estado_civil;Soltero;0;Estado civil postulante
 ;Casado;2;
 ;Divorciado ;3;
 ;Viudo;4;
-inscripcion__modalidad__nombre;EXAMEN ORDINARIO;0;Modalidad de ingreso elegida
+inscripcion__modalidad__nombre;<VALOR_SENSIBLE_NO_PUBLICABLE>;0;Modalidad de ingreso elegida
 ;CPU MAYO-JULIO;1;
 ;PRIMERA OPCIÓN;2;
 ;CPU ENERO-MARZO;3;
@@ -127,7 +127,7 @@ inscripcion__modalidad__nombre;EXAMEN ORDINARIO;0;Modalidad de ingreso elegida
 ;TRASLADOS INTERNOS;11;
 ;COAR-APURÍMAC ;12;
 ;TRASLADOS EXTERNOS;13;
-inscripcion__escuela__nombre;INGENIERÍA CIVIL;0;Carrera profesional seleccionada
+inscripcion__escuela__nombre;<VALOR_SENSIBLE_NO_PUBLICABLE>;0;Carrera profesional seleccionada
 ;ADMINISTRACIÓN;1;
 ;EDUCACIÓN INICIAL INTERCULTURAL BILINGÜE: PRIMERA Y SEGUNDA INFANCIA,;2;
 ;INGENIERÍA INFORMÁTICA Y SISTEMAS;3;

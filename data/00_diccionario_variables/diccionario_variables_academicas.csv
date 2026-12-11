@@ -1,9 +1,9 @@
 ﻿Variable;Descripción;Ejemplo;VALOR
-Semestre;Semestre al cual corresponde ;74543669;ALTO
-ID ESCUELA;Identificador de la escula;LISETH;ALTO
-NOMESCUELA;Nombre de la escula ;VERA HUACHACA;ELIMINAR
+Semestre;Semestre al cual corresponde ;<EJEMPLO_SINTETICO_ANONIMIZADO>;ALTO
+ID ESCUELA;Identificador de la escula;<EJEMPLO_SINTETICO_ANONIMIZADO>;ALTO
+NOMESCUELA;Nombre de la escula ;<EJEMPLO_SINTETICO_ANONIMIZADO>;ELIMINAR
 ID ESTUDIANTE;Código de estuadiate;F;ALTO
-ESTUDIANTE;Nombre del estudiante;2002-03-05 00:00:00;ELIMINAR
+ESTUDIANTE;Nombre del estudiante;<EJEMPLO_SINTETICO_ANONIMIZADO>;ELIMINAR
 SEXO;indentificador de genero;1376698;ALTO
 MODALIDAD;Modalidad de ingreso;Público;ELIMINAR
 COD ASIG;Códgio de la asignatura matriculada;EXAMEN ORDINARIO;VER
