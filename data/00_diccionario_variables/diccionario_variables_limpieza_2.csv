@@ -1,0 +1,10 @@
+﻿Variable;Descripción;Ejemplo;Tipo
+ESCULA PROFESIONAL;Nombre de la escula profesional;74543669;Categórico
+CODIGO;Codigo del estudiante;LISETH;Categórico
+DNI;DNI o identificador del estudiante;VERA HUACHACA;Categórico
+AP PATERNO;Apellido parte del estudiante;F;Categórico
+AP MATERNO;Apellido materno del estudiante;2002-03-05 00:00:00;Fecha/Hora
+NOMBRES;Nombrel del estudiante;1376698;Categórico
+;;;
+;;;
+Descripción de la data: Los datos que se encuentran en esta data son estudiantes matriculados del 2019 al 2024(No especifica el semestre);;;
