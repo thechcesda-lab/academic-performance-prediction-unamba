@@ -15,13 +15,13 @@ La limpieza modifica columnas, tipos y categorías documentadas, pero conserva l
 | Padrón limpio | 7 729 | 7 729 | Igual |
 | Becarios limpios | 478 | 477 | Diferencia justificada: v1 conserva una fila de encabezado como registro |
 
-Las columnas personales se eliminan y el vínculo común es `ID_ESTUDIANTE_SUSTITUTO`.
+Las columnas personales se eliminan. El vínculo de persona es `ID_ESTUDIANTE_SUSTITUTO` y el vínculo académico por código es `ID_CODIGO_SUSTITUTO`.
 
 ## Estructura
 
 - `01_socioeconomica/`: unión semestral y limpieza de variables socioeconómicas.
 - `02_ingreso_postulantes/`: limpieza de datos de ingreso y postulantes.
-- `03_academica/`: limpieza y homologación de notas por semestre.
+- `03_academica/`: limpieza y homologación de notas por semestre, conservando las claves sustitutas necesarias para la unión.
 - `04_padron_estudiantes/`: limpieza del padrón de estudiantes y matrículas.
 - `05_becarios/`: limpieza de archivos de becarios.
 
@@ -37,10 +37,10 @@ Las columnas personales se eliminan y el vínculo común es `ID_ESTUDIANTE_SUSTI
 
 ## Proceso
 
-1. Leer la fuente original sin modificarla.
+1. Leer la fuente anonimizada sin modificarla.
 2. Diagnosticar estructura, tipos, nulos, duplicados, categorías y cobertura.
 3. Aplicar únicamente reglas justificadas por la exploración.
-4. Verificar filas, columnas, claves y distribuciones antes y después.
+4. Verificar filas, columnas, ambas claves sustitutas y distribuciones antes y después.
 5. Guardar una salida limpia por fuente.
 6. En la etapa de unión, incorporar solo las fuentes que tengan una clave compatible y cobertura suficiente.
 
@@ -48,7 +48,7 @@ La exploración y la limpieza son etapas de preparación; la decisión final de 
 
 ## Regla de ejecución
 
-Los notebooks leen desde `reproducibility_v2/data/01_data_inicial` y escriben únicamente en `reproducibility_v2/data/02_data_unificada` o en una subcarpeta de salida documentada. No se sobreescriben los archivos originales.
+Los notebooks leen desde `reproducibility_v2/data/01_data_inicial` y escriben únicamente en `reproducibility_v2/data/02_data_unificada` o en una subcarpeta de salida documentada. No se sobreescriben los archivos originales. Las salidas de limpieza son insumos intermedios; la secuencia final de unión se valida en `03_union_datos`.
 
 ## Correspondencia con el material original
 
