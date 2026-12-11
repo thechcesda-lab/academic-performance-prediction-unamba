@@ -20,13 +20,13 @@ La versión pública debe entrenarse con datos sintéticos o anonimizados y no d
 - `03_validacion_actitudinal.ipynb`
 - `04_validacion_promedio_final.ipynb`
 
-Son copias públicas sanitizadas de los notebooks originales: se conservaron las celdas de código, se eliminaron las salidas ejecutadas y se actualizaron las rutas para usar el dataset público de `reproducibility/data/03_data_transformada/03_dataset_modelamiento`.
+Son copias públicas sanitizadas de los notebooks originales. Sus rutas apuntan exclusivamente a `reproducibility_v2` y no modifican la v1.
 
-El dataset público ya contiene `NSP` transformado a `-1` en `PCC`, `PCP`, `PCA` y `PF`. Por eso se eliminaron de estos notebooks las celdas que repetían `replace("NSP", -1)`. Se conserva únicamente la conversión posterior de notas a clases `0–5`.
+El modelamiento recibe la tabla final v2 antes de la transformación ordinal, para que `convert_ranges()` se aplique una sola vez.
 
 ## Metodología de modelamiento
 
-El dataset de entrada es `reproducibility/data/03_data_transformada/03_dataset_modelamiento/dataset_final_modelamiento_cpa_historico.csv`, con 151 203 registros y 44 columnas.
+El dataset de entrada es `reproducibility_v2/data/02_data_unificada/05_union_final/03_bases_unificadas/dataset_unificado_final.csv`, con 151 203 registros y 44 columnas. La entrada fue validada y todas las variables objetivo (`PCC`, `PCP`, `PCA`, `PF`) tienen 151 203 valores no nulos.
 
 Para cada modelo se realiza este flujo:
 
