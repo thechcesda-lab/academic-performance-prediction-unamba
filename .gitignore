@@ -3,9 +3,12 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Tabla maestra y datos sensibles
-secret/
+# Tabla maestra y datos sensibles: nunca se versionan
+data/00_anonimizacion/*
+data/00_anonimizacion/**/*
 mapping/
+secret/
+private/
 *.parquet
 *.xlsx
 *.xls
@@ -13,3 +16,7 @@ mapping/
 # Salidas temporales
 logs/
 outputs/
+
+# Permite conservar instrucciones, sin permitir mapas ni copias de datos
+!data/00_anonimizacion/
+!data/00_anonimizacion/README.md

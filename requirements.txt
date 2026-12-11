@@ -3,6 +3,7 @@ pandas>=2.0
 numpy>=1.24
 openpyxl>=3.1
 xlrd>=2.0
+python-calamine>=0.3
 
 # Notebooks y visualización
 jupyter>=1.0

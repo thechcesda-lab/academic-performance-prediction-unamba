@@ -4,7 +4,9 @@ Esta carpeta reconstruirá el flujo de datos y modelamiento usando una clave sus
 
 ## Flujo
 
-`data/00_diccionario_variables` → `data/01_data_inicial` → `data/02_data_unificada` → `data/03_data_transformada` → `data/04_data_modelamiento`
+`notebooks/00_anonimizacion` → `data/01_data_inicial` → `data/02_data_unificada` → `data/03_data_transformada` → `data/04_data_modelamiento`
+
+La carpeta privada `data/00_anonimizacion` contiene localmente la tabla maestra de correspondencias, pero está excluida por `.gitignore`. La etapa `00` elimina los identificadores personales antes de que los datos ingresen a `data/01_data_inicial`.
 
 ## Reglas principales
 
