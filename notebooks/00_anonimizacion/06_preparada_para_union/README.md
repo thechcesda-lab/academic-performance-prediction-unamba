@@ -1,3 +1,5 @@
 # Anonimización de datos preparados para unión
 
-Los archivos académicos semestrales preparados deben usar el mismo vínculo por `CODIGO` y conservarse en `data/01_data_inicial/06_preparada_para_union`.
+Ejecutar `01_anonimizar_preparada.ipynb` y después `01_validar_preparada.ipynb`.
+
+Esta etapa es principalmente de vínculo: reemplaza `CODIGO` por `ID_ESTUDIANTE_SUSTITUTO`, elimina `DOCENTE` y conserva semestre, asignaturas, notas, targets, grupos y pesos.

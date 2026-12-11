@@ -1,3 +1,5 @@
 # Anonimización académica
 
-Las fuentes académicas se vinculan por `ID ESTUDIANTE`/`CODIGO` mediante el puente privado y se guardan en `data/01_data_inicial/03_academica`.
+Ejecutar `01_anonimizar_academica.ipynb` y después `01_validar_academica.ipynb`.
+
+Las fuentes con `ID ESTUDIANTE` y las fuentes con `CODIGO` se convierten al mismo `ID_ESTUDIANTE_SUSTITUTO`. También se elimina `ESTUDIANTE` y `DOCENTE`.
