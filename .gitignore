@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Tabla maestra y datos sensibles
+secret/
+mapping/
+*.parquet
+*.xlsx
+*.xls
+
+# Salidas temporales
+logs/
+outputs/
