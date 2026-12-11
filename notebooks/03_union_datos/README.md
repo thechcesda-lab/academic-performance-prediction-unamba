@@ -16,13 +16,19 @@ Todos los notebooks siguen el mismo estándar editorial: **Propósito**, **Entra
    Consolida los semestres y prepara la relación entre cursos, docentes y registros académicos.
 
 4. **04_union_general_con_docentes.ipynb**
-   Integra la base académica general con la información de cursos/docentes y conserva los registros con `PF` disponible, que es el criterio que conduce al conjunto final de 151,203 registros.
+   Integra la base académica general con la información de cursos/docentes y conserva los registros con `PF` disponible. Resultado verificado: 174,817 registros.
 
 5. **05_calculo_indicadores_academicos_historicos.ipynb**
-   Calcula `N_materias_aprobadas`, `N_NSP` y `pro_nt_desaprovadas` recorriendo los semestres anteriores de cada estudiante. Para cada semestre actual, solo utiliza información previa; no usa `PCC`, `PCP`, `PCA` ni `PF` como entradas de esos conteos. El ejemplo usa datos sintéticos y no expone identificadores reales.
+   Calcula `N_materias_aprobadas`, `N_NSP` y `pro_nt_desaprovadas` recorriendo los semestres anteriores de cada estudiante. Resultado verificado: 174,817 registros y 17 columnas.
 
 ## Relación con las etapas siguientes
 
-La salida preparada aquí pasa a `04_transformacion_datos`, donde se aplican los mapeos categóricos y se genera el dataset listo para modelamiento. El cálculo histórico conserva 151 203 registros y alimenta la salida final de 44 columnas.
+La salida preparada aquí pasa a `04_transformacion_datos`, donde se aplican los mapeos categóricos y se genera el dataset transformado. La secuencia verificada es:
+
+```text
+03 consolidación académica: 174,834 filas
+04 filtro PF:              174,817 filas
+05 indicadores históricos: 174,817 filas
+```
 
 > Nota: los notebooks fueron trasladados como base de trabajo. Antes de ejecutar la secuencia completa se deben revisar las rutas y sustituir las claves originales de unión por `ID_ESTUDIANTE_SUSTITUTO` en cada etapa.
