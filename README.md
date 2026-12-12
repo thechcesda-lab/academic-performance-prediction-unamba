@@ -1,4 +1,4 @@
-# Academic Performance Prediction at UNAMBA
+# Predicción del Rendimiento Académico en la UNAMBA
 
 Flujo reproducible para predecir el rendimiento académico de estudiantes de la Universidad Nacional Micaela Bastidas de Apurímac (UNAMBA), utilizando datos anonimizados y modelos de aprendizaje automático.
 
