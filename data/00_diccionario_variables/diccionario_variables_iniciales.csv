@@ -1,0 +1,39 @@
+﻿Categoría;Variable;Descripción;Ejemplo;Tipo
+Identificación;inscripcion__postulante__nro_documento;Documento identidad postulante  ;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+;inscripcion__postulante__nombres;Nombres completos postulante  ;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+;inscripcion__postulante__apellidos;Apellidos completos postulante;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+;inscripcion__postulante__sexo;Género (Femenino/Masculino) ;F;Categórico
+;inscripcion__postulante__fecha_nacimiento;Fecha nacimiento postulante;<EJEMPLO_SINTETICO_ANONIMIZADO>;Fecha/Hora
+;inscripcion__postulante__colegio__codigo_modular;Código institución educativa ;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+;inscripcion__postulante__colegio__tipo;Tipo de colegio (Público/Privado) ;Público;Categórico
+Académico;inscripcion__modalidad__nombre;Modalidad admisión postulada ;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+;inscripcion__ciclo__nombre;Proceso admisión específico    ;<EJEMPLO_SINTETICO_ANONIMIZADO>;Texto
+;inscripcion__escuela__nombre;Carrera profesional postulada;<EJEMPLO_SINTETICO_ANONIMIZADO>;Texto
+;modalidad_preparacion;Método de preparación académica ;Cpu;Categórico
+;eleccion_carrera;Razón para elegir profesión;Orientación Vocacional;Texto
+;numero_veces_postula;Veces que ha aplicado                  ;1;Numérico
+Socioeconómico;tipo_vivienda;Característica de domicilio      ;Casa propia;Categórico
+;trabaja;Situación laboral actual ;Eventual;Categórico
+;financia_estudios;Responsable pago educación   ;Ambos padres;Categórico
+;ingreso_familiar;Rango salario familiar ;Menos de 460;Categórico
+;gasto_familiar;Rango gastos familiares  ;Menos de 460;Categórico
+;condicion_economica;Ocupación principal postulante ;Comerciante;Categórico
+Familiar;numero_personas_hogar;Cantidad familiares en casa;1 a 3;Categórico
+;dontrabaja_padre;Ocupación del padre    ;Agricultor;Categórico
+;condactual_padre;Situación laboral padre ;Agricultor;Categórico
+;dontrabaja_madre;Ocupación de la madre     ;Independiente;Categórico
+;condactual_madre;Situación laboral madre     ;Comerciante;Categórico
+;nivel_educapadre;Educación máxima del padre;Primaria / Secundaria;Texto
+;nivel_educamadre;Educación máxima de madre      ;Primaria / Secundaria;Texto
+Ubicación / Contacto;inscripcion__telefono;Número contacto telefónico;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+;inscripcion__email;Correo electrónico contacto ;<EJEMPLO_SINTETICO_ANONIMIZADO>;Texto
+;inscripcion__distrito_vive;Distrito actual residencia;Otro;Categórico
+;inscripcion__distrito_procedencia__nombre;Dirección exacta residencia  ;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+;inscripcion__direccion_vive;Modalidad admisión postulada       ;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+Otros;condicion_discapacidad;Posee discapacidad (Sí/No) ;NO;Binario
+;inscripcion__estado_inscripcion;Estado proceso inscripción;Inscrito;Categórico
+;inscripcion__estado_civil;Estado civil postulante  ;Soltero;Categórico
+;inscripcion__puntaje;Puntuación total postulación ;1515;Numérico
+;fecha_inscripcion;Fecha registro postulación   ;2020-11-14 03:03:40;Fecha/Hora
+;;;;
+Descripcion: Los datos e encuentran de 2022-1 a 2024-2 toda unidas en un soo excel;;;;

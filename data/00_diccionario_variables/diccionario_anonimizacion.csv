@@ -1,0 +1,8 @@
+﻿Etapa;Fuente de vínculo;Clave original;Clave de salida;Tratamiento;Estado
+Socioeconómica;Puente privado;inscripcion__postulante__nro_documento;ID_ESTUDIANTE_SUSTITUTO;Reemplazar DNI y eliminar campos personales;Implementado
+Ingreso/postulantes;Puente privado;postulante__dni o inscripcion__postulante__nro_documento;ID_ESTUDIANTE_SUSTITUTO;Reemplazar DNI y eliminar campos personales;Implementado
+Académica;Puente privado;ID ESTUDIANTE o CODIGO;ID_ESTUDIANTE_SUSTITUTO;Reemplazar código y eliminar ESTUDIANTE/DOCENTE;Implementado
+Padrón;Puente privado;DNI y CODIGO;ID_ESTUDIANTE_SUSTITUTO;Usar para construir el puente y no publicar originales;Implementado
+Becarios;Puente privado;DNI;ID_ESTUDIANTE_SUSTITUTO;Eliminar DNI, nombres, celular y correo;Implementado
+Preparada para unión;Puente privado;CODIGO;ID_ESTUDIANTE_SUSTITUTO;Reemplazar CODIGO y eliminar DOCENTE;Implementado
+Casos sin puente;Clave determinista de respaldo;DNI o CODIGO sin correspondencia;ID_ESTUDIANTE_SUSTITUTO;Conservar vínculo interno sin inventar unión académica;Documentado

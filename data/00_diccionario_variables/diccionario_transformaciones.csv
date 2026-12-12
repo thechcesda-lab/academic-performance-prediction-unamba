@@ -1,0 +1,146 @@
+﻿Variable original;Dato inicial;Transformación propuesta;Utilidad
+modalidad_preparacion;Cpu;0;Comparar preparación examen postulantes
+;Independiente;1;
+;Academia;2;
+;Otro;3;
+eleccion_carrera;Orientación Vocacional;0;Motivación principal para elegir profesión
+;Otro;1;
+;Influencia familiar;2;
+;Aptitudes;3;
+;Costos de formación Prof;4;
+;Campo de acción;5;
+tipo_vivienda;Costos de formación Prof;0;Indicador de nivel socioeconómico familiar
+;Alquilada/Anticresis;1;
+;Casa propia;2;
+;Otro;3;
+;Cuarto y/o Internado;4;
+; Improvisada o precaria y  Departamento en Edificio;5;
+trabaja;No;0;Impacto laboral en rendimiento académico
+;Eventual ;1;
+;Si;2;
+financia_estudios;Ambos padres;0;Responsables económicos de educación
+;Madre;1;
+;Uno mismo;2;
+;Padre;3;
+;Parientes ;4;
+;Otros ;5;
+condicion_economica;Agricultor;0;Ocupación principal del postulante
+;Independiente;1;
+;Otro;2;
+;Comerciante;3;
+;Empleado Contratado;4;
+;Empleado Estable;5;
+;Obrero;6;
+;Desempleado;7;
+;Cesante o Jubilado;8;
+numero_personas_hogar;4 a 6;0;Tamaño del núcleo familiar
+;1 a 3;1;
+;7 a 9 y;2;
+;Más de 9 miembros;3;
+dontrabaja_padre;Agricultor;0;Sector laboral del padre
+;Independiente;1;
+;Otro;2;
+;Sector Público;3;
+;Comerciante;4;
+;Sector Privado;5;
+condactual_padre;Agricultor;0;Situación laboral paterna
+;Otro;1;
+;Auxiliar/Obrero;2;
+;Empleador;3;
+;Desempleado;4;
+;Profesional Dependiente;5;
+;Comerciante formal;6;
+; Técnico Dependiente;7;
+;Profesional Indenpendiente;8;
+;Comerciante informal;9;
+; Cesante/Jubilado;10;
+dontrabaja_madre;Ama de Casa;0;Sector laboral de la madre
+;Agricultora;1;
+;Comerciante;2;
+;Sector Público;3;
+;Independiente;4;
+;Otro ;5;
+;Sector Privado;6;
+condactual_madre;Ama de casa;0;Situación laboral materna
+;Agricultura;1;
+;Otro;2;
+;Comerciante;3;
+;Profesional dependiente;4;
+;Profesional independiente;5;
+;Técnico/Auxiliar;6;
+;Cesante/Jubilada;7;
+ingreso_familiar;De 461 a 700;0;Nivel socioeconómico familiar
+;Menos de 460;1;
+;De 701 a 1,000;2;
+;De 1,001 a 1,500;3;
+;De 1,501 a 2,400 y;4;
+;Más de 2,401;5;
+gasto_familiar;De 461 a 700;0;Capacidad de gestión económica
+;Menos de 460;1;
+;De 701 a 1,000;2;
+;De 1,001 a 1,500;3;
+;De 1,501 a 2,400;4;
+;Más de 2,401;5;
+nivel_educapadre;Primaria / Secundaria;0;Formación académica paterna
+;Sin instrucción;1;
+;Sup. Univ. Incompleto / Sup. Técnico;2;
+;Superior Universitario;3;
+;Superior Pedagógico;4;
+;Doctor / Magíster / 2da Especialización;5;
+nivel_educamadre;Primaria / Secundaria;0;Formación académica materna
+;Sin instrucción;1;
+;Sup. Univ. Incompleto / Sup. Técnico;2;
+;Superior Universitario ;3;
+;Superior Pedagógico;4;
+; Doctor / Magíster / 2da Especialización;5;
+condicion_discapacidad;NO;0;Inclusión educativa postulante
+;SI;1;
+fecha_inscripcion;2022-04-09 15:54:17;2022-04-09 00:00:00;Momento de registro postulación
+inscripcion__postulante__sexo;M;0;Género del aspirante
+;F;1;
+inscripcion__postulante__colegio__tipo;Público;0;Tipo de institución educativa
+;Privado;1;
+;Publico;0;
+inscripcion__estado_inscripcion;No ingreso;0;Resultado proceso admisión
+;Ingreso;1;
+;No se presento;2;
+;Renuncia a Escuela;3;
+;Exámen Anulado;4;
+;Inscrito y;5;
+;observado;6;
+inscripcion__estado_civil;Soltero;0;Estado civil postulante
+;Comprometido;1;
+;Casado;2;
+;Divorciado ;3;
+;Viudo;4;
+inscripcion__modalidad__nombre;<VALOR_SENSIBLE_NO_PUBLICABLE>;0;Modalidad de ingreso elegida
+;CPU MAYO-JULIO;1;
+;PRIMERA OPCIÓN;2;
+;CPU ENERO-MARZO;3;
+;CPU SETIEMBRE-DICIEMBRE;4;
+;CPU ENERO – ABRIL;5;
+;CPU OCTUBRE – DICIEMBRE;6;
+;VÍCTIMAS DEL TERRORISMO;7;
+;PRIMEROS PUESTOS;8;
+;PERSONAS CON DISCAPACIDAD;9;
+;TITULADOS O GRADUADOS;10;
+;TRASLADOS INTERNOS;11;
+;COAR-APURÍMAC ;12;
+;TRASLADOS EXTERNOS;13;
+inscripcion__escuela__nombre;<VALOR_SENSIBLE_NO_PUBLICABLE>;0;Carrera profesional seleccionada
+;ADMINISTRACIÓN;1;
+;EDUCACIÓN INICIAL INTERCULTURAL BILINGÜE: PRIMERA Y SEGUNDA INFANCIA,;2;
+;INGENIERÍA INFORMÁTICA Y SISTEMAS;3;
+;INGENIERÍA DE MINAS;4;
+;MEDICINA VETERINARIA Y ZOOTECNIA;5;
+;INGENIERÍA AGROINDUSTRIAL;6;
+; ADMINISTRACIÓN (TAMBOBAMBA);7;
+;CIENCIA POLÍTICA Y GOBERNABILIDAD;8;
+;INGENIERÍA DE MINAS (HAQUIRA);9;
+;INGENIERÍA AGROECOLÓGICA Y DESARROLLO RURAL (VILCABAMBA);10;
+inscripcion_postulante_semestre;2023-I;0;Periodo académico de postulación
+;2024-I;1;
+;2022-I;2;
+;2023-II;3;
+;2022-II ;4;
+;2024-II;5;

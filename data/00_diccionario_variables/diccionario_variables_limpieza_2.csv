@@ -1,0 +1,10 @@
+﻿Variable;Descripción;Ejemplo;Tipo
+ESCULA PROFESIONAL;Nombre de la escula profesional;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+CODIGO;Codigo del estudiante;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+DNI;DNI o identificador del estudiante;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+AP PATERNO;Apellido parte del estudiante;F;Categórico
+AP MATERNO;Apellido materno del estudiante;<EJEMPLO_SINTETICO_ANONIMIZADO>;Fecha/Hora
+NOMBRES;Nombrel del estudiante;<EJEMPLO_SINTETICO_ANONIMIZADO>;Categórico
+;;;
+;;;
+Descripción de la data: Los datos que se encuentran en esta data son estudiantes matriculados del 2019 al 2024(No especifica el semestre);;;

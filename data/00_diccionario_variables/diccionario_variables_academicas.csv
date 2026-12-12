@@ -1,0 +1,16 @@
+﻿Variable;Descripción;Ejemplo;VALOR
+Semestre;Semestre al cual corresponde ;<EJEMPLO_SINTETICO_ANONIMIZADO>;ALTO
+ID ESCUELA;Identificador de la escula;<EJEMPLO_SINTETICO_ANONIMIZADO>;ALTO
+NOMESCUELA;Nombre de la escula ;<EJEMPLO_SINTETICO_ANONIMIZADO>;ELIMINAR
+ID ESTUDIANTE;Código de estuadiate;F;ALTO
+ESTUDIANTE;Nombre del estudiante;<EJEMPLO_SINTETICO_ANONIMIZADO>;ELIMINAR
+SEXO;indentificador de genero;1376698;ALTO
+MODALIDAD;Modalidad de ingreso;Público;ELIMINAR
+COD ASIG;Códgio de la asignatura matriculada;EXAMEN ORDINARIO;VER
+GRUPO;Corresponde si la materia abre mas de un grupo;ADMISIÓN 2020-I;MEDIO
+NOM ASIG;Nombre de la asignatura;EAAPII;ELIMINAR
+NUM MATRICULA;Número de veces que se matricula en dicha asignatura;Cpu;Categórico
+NOTA;Nota final de todas las aignaturas;Orientación Vocacional;Texto
+;;;
+;;;
+Descripción: Los datos que se encuentran de estada data son del 2019-1 al 2023-2. Los datos de se encuentran dentro de un excel distribuidos por secciones por semestre;;;
