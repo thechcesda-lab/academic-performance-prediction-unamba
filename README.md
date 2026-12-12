@@ -233,6 +233,8 @@ Los indicadores históricos —por ejemplo, materias aprobadas, cantidad de NSP 
 
 ## Controles de reproducibilidad
 
+La trazabilidad detallada de registros iniciales, duplicados, incompletos, eliminados y finales está documentada en [`docs/trazabilidad_depuracion.md`](docs/trazabilidad_depuracion.md). El documento también identifica la etapa de cada mapa de faltantes y explica por qué la fuente de becarios no se incorpora al dataset final.
+
 Cada etapa debe verificar:
 
 - cantidad de filas antes y después;
