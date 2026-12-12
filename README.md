@@ -1,4 +1,49 @@
-# Reproducibility v2
+# Academic Performance Prediction at UNAMBA
+
+Flujo reproducible para predecir el rendimiento académico de estudiantes de la Universidad Nacional Micaela Bastidas de Apurímac (UNAMBA), utilizando datos anonimizados y modelos de aprendizaje automático.
+
+Este repositorio contiene la versión `reproducibility_v2` del proyecto: anonimización, exploración, limpieza, integración, transformación, entrenamiento y validación.
+
+> **Estado del proyecto:** el pipeline de datos está documentado y sus principales hitos están validados. Los notebooks de modelamiento están preparados; la generación de nuevas métricas queda pendiente.
+
+## Repositorio
+
+Repositorio independiente:
+
+```text
+https://github.com/thechcesda-lab/academic-performance-prediction-unamba
+```
+
+## Instalación
+
+Se recomienda Python 3.10 o superior y un entorno virtual:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+En Windows, la activación del entorno puede realizarse con:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+## Ejecución general
+
+Los notebooks deben ejecutarse en el siguiente orden:
+
+```text
+00_anonimizacion
+01_exploracion_variables
+02_limpieza_datos
+03_union_datos
+04_transformacion_datos
+05_modelamiento
+```
+
+Antes de continuar con la siguiente etapa, se deben verificar las filas, columnas, claves, nulos y ausencia de identificadores personales.
 
 ## Descripción del proyecto
 
@@ -112,7 +157,7 @@ Se utilizan dos claves estables:
 | `ID_ESTUDIANTE_SUSTITUTO` | Identificar consistentemente a una persona sin exponer su identidad. |
 | `ID_CODIGO_SUSTITUTO` | Mantener la granularidad del código académico para unir matrícula, cursos y notas. |
 
-El puente privado se encuentra en:
+El puente privado debe mantenerse únicamente en el entorno local autorizado y no forma parte de este repositorio. La ruta esperada durante la ejecución es:
 
 ```text
 data/00_anonimizacion/puente_privado_dni_codigo.csv
@@ -131,7 +176,7 @@ CODIGO       → ID_CODIGO_SUSTITUTO
 
 `ID_ESTUDIANTE_SUSTITUTO` representa a una persona de forma estable. `ID_CODIGO_SUSTITUTO` representa cada código académico y evita mezclar códigos distintos que pertenecen a una misma persona. Esta separación es necesaria para conservar la misma granularidad de las uniones de la fuente original.
 
-La tabla privada de correspondencias está excluida por `.gitignore`. Sin esa tabla no es posible reconstruir la identidad real a partir de las salidas públicas.
+La tabla privada de correspondencias está excluida por `.gitignore`, al igual que los archivos Excel, Parquet, salidas temporales y entornos virtuales. Sin esa tabla no es posible reconstruir la identidad real a partir de las salidas públicas.
 
 ## Fuentes y cobertura
 
